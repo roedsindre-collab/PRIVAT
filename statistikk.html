@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Statistikk – Sindres Fotballkrok</title>
+  <link rel="stylesheet" href="stylestats.css">
+</head>
+<body>
+
+<header>
+  <nav class="navbar">
+    <div class="logo">
+      <a href="index.html"><img src="bilder/logo.png" alt="Sindres Fotballkrok"></a>
+    </div>
+
+    <ul class="nav-links">
+      <li><a href="index.html" class="active">Hjem</a></li>
+      <li><a href="nyheter.html">Nyheter</a></li>
+      <li><a href="kamper.html">Kamper</a></li>
+      <li><a href="statistikk.html">Statistikk</a></li>
+      <li><a href="ommeg.html">Om meg</a></li>
+      <li><a href="kontakt.html">Kontakt</a></li>
+      <li><a href="abonnement.html">Abonnement</a></li>
+    </ul>
+
+    <div class="auth-buttons">
+      <a href="loginn.html" class="glød-knapp-sm hvit-bakgrunn">Logg inn</a>
+      <a href="registrer.html" class="glød-knapp-sm hvit-bakgrunn">Registrer</a>
+    </div>
+
+    <!-- Hamburger for mobil -->
+    <div class="hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </nav>
+</header>
+
+
+
+
+
+<main>
+  <h1>STATISTIKK – PREMIER LEAGUE</h1>
+
+  <!-- Målstatistikk -->
+  <section class="stat-section">
+    <h2>Topp Scorere</h2>
+    <div class="bars">
+      <div class="bar" style="--value:21" data-goals="21" data-assists="8">
+        <span class="player-name">Erling Haaland</span>
+        <div class="tooltip"></div>
+      </div>
+      <div class="bar" style="--value:19" data-goals="19" data-assists="6">
+        <span class="player-name">Mohamed Salah</span>
+        <div class="tooltip"></div>
+      </div>
+      <div class="bar" style="--value:17" data-goals="9" data-assists="3">
+        <span class="player-name">Hugo Ekitike</span>
+        <div class="tooltip"></div>
+      </div>
+      <div class="bar" style="--value:15" data-goals="5" data-assists="2">
+        <span class="player-name">Gyokeres</span>
+        <div class="tooltip"></div>
+      </div>
+      <div class="bar" style="--value:14" data-goals="3" data-assists="1">
+        <span class="player-name">Mbeumo</span>
+        <div class="tooltip"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- xGOT -->
+  <section class="stat-section">
+    <h2>Expected Goals On Target (xGOT)</h2>
+    <div class="bars">
+      <div class="bar xgot" style="--value:15.2" data-goals="26" data-assists="11">
+        <span class="player-name">Erling Haaland</span>
+        <div class="tooltip"></div>
+      </div>
+      <div class="bar xgot" style="--value:13.1" data-goals="22" data-assists="9">
+        <span class="player-name">Mohamed Salah</span>
+        <div class="tooltip"></div>
+      </div>
+      <div class="bar xgot" style="--value:11.4" data-goals="14" data-assists="5">
+        <span class="player-name">Ekitike</span>
+        <div class="tooltip"></div>
+      </div>
+      <div class="bar xgot" style="--value:10.0" data-goals="6" data-assists="3">
+        <span class="player-name">Gyokeres</span>
+        <div class="tooltip"></div>
+      </div>
+      <div class="bar xgot" style="--value:9.5" data-goals="3" data-assists="2">
+        <span class="player-name">Mbeumo</span>
+        <div class="tooltip"></div>
+      </div>
+    </div>
+  </section>
+
+  <a href="index.html" class="tilbake">← Tilbake til Hjem</a>
+</main>
+
+<footer>
+  <p>© 2025 Sindre`s Fotballkrok ⚽</p>
+</footer>
+
+<script src="scriptstats.js"></script>
+</body>
+</html>
+

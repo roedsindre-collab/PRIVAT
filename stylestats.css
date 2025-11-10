@@ -1,0 +1,144 @@
+body {
+  background: linear-gradient(160deg, #0b3d0b, #003300);
+  font-family: Arial, sans-serif;
+  color: #fff;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #111;
+  padding: 10px 20px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 15px;
+}
+
+.nav-links li a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.nav-links li a:hover, .nav-links li a.active {
+  color: #ff4444;
+  text-shadow: 0 0 8px #ff4444;
+}
+
+.logo img {
+  height: 50px;
+}
+
+main {
+  max-width: 1000px;
+  margin: 50px auto;
+  padding: 20px;
+}
+
+h1 {
+  font-size: 3em;
+  text-align: center;
+  color: #ff4444;
+  text-shadow: 0 0 15px #ff4444;
+  margin-bottom: 50px;
+}
+
+.stat-section {
+  margin-bottom: 50px;
+}
+
+.stat-section h2 {
+  font-size: 2em;
+  text-align: center;
+  margin-bottom: 30px;
+  color: #ffd700;
+  text-shadow: 0 0 8px #ffd700;
+}
+
+.bars {
+  display: flex;
+  justify-content: space-around;
+  align-items: flex-end;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.bar {
+  background-color: #ff4444;
+  width: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  border-radius: 10px 10px 0 0;
+  transition: height 1s ease-out, filter 0.3s;
+  position: relative;
+  cursor: pointer;
+}
+
+.bar.xgot {
+  background-color: #00ccff;
+}
+
+.bar:hover {
+  filter: brightness(1.2);
+}
+
+.player-name {
+  position: absolute;
+  bottom: -25px;
+  width: 100px;
+  text-align: center;
+  font-size: 0.9em;
+  color: #fff;
+  transform: rotate(-45deg);
+}
+
+.tooltip {
+  position: absolute;
+  bottom: 110%;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: rgba(0,0,0,0.8);
+  color: #fff;
+  padding: 6px 10px;
+  border-radius: 6px;
+  font-size: 0.9em;
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s;
+}
+
+.bar:hover .tooltip {
+  opacity: 1;
+}
+
+a.tilbake {
+  display: inline-block;
+  margin: 20px auto 50px auto;
+  text-decoration: none;
+  color: #ff4444;
+  font-weight: bold;
+  text-shadow: 0 0 5px #ff4444;
+  transition: transform 0.2s;
+}
+
+a.tilbake:hover {
+  transform: scale(1.05);
+  text-shadow: 0 0 15px #ff4444;
+}
+
+footer {
+  text-align: center;
+  padding: 15px;
+  background-color: #111;
+  color: #fff;
+  font-size: 0.9em;
+}
+

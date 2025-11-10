@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PSG VS Bayern München - Sindres Fotballkrok</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .lagoppstilling-container {
+      margin-top: 30px;
+    }
+
+    .bane {
+      margin-top: 20px;
+      padding: 20px;
+      background: linear-gradient(to bottom, #191970, #0a043c);
+      border-radius: 15px;
+      color: #fff;
+      display: none;
+      text-align: center;
+    }
+
+    .spiller {
+      display: inline-block;
+      margin: 5px;
+      padding: 10px 15px;
+      background-color: rgba(0, 102, 255, 0.8);
+      border-radius: 8px;
+      font-weight: bold;
+      min-width: 80px;
+      transition: all 0.5s ease;
+    }
+
+    .benk {
+      margin-top: 15px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .benk .spiller {
+      background-color: rgba(255, 0, 0, 0.7);
+    }
+
+    .lagoppstilling-container button {
+      margin: 10px;
+      padding: 8px 16px;
+      font-size: 16px;
+      cursor: pointer;
+      border-radius: 8px;
+      border: none;
+      background-color: #004aad;
+      color: #fff;
+      transition: all 0.3s ease;
+    }
+
+    .lagoppstilling-container button:hover {
+      background-color: #012a66;
+    }
+
+    .statistikk-tabell {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 20px;
+    }
+
+    .statistikk-tabell th, .statistikk-tabell td {
+      border: 1px solid #ccc;
+      padding: 8px;
+      text-align: center;
+    }
+
+    .statistikk-tabell th {
+      background-color: #004aad;
+      color: #fff;
+    }
+
+    .statistikk-tabell tr:nth-child(even) {
+      background-color: rgba(0,0,0,0.05);
+    }
+  </style>
+</head>
+<body>
+<header>
+  <nav class="navbar">
+    <div class="logo">
+      <a href="index.html"><img src="bilder/logo.png" alt="Sindres Fotballkrok"></a>
+    </div>
+
+    <ul class="nav-links">
+      <li><a href="index.html">Hjem</a></li>
+      <li><a href="nyheter.html">Nyheter</a></li>
+      <li><a href="kamper.html" class="active">Kamper</a></li>
+      <li><a href="statistikk.html">Statistikk</a></li>
+      <li><a href="spillere.html">Spillere</a></li>
+      <li><a href="ommeg.html">Om meg</a></li>
+      <li><a href="kontakt.html">Kontakt</a></li>
+      <li><a href="abonnement.html">Abonnement</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <h1>PSG VS Bayern München</h1>
+
+  <div class="mini-bane">
+    <div class="ball"></div>
+    <p class="bane-text">Parc des Princes</p>
+  </div>
+
+  <div class="kamp-info">
+    <p>Stadion: Parc des Princes</p>
+    <p>Dato: Fredag 14. November 2025</p>
+    <p>Klokkeslett: 21:00</p>
+  </div>
+
+  <div class="kamp-statistikk">
+    <h2>Statistikk</h2>
+    <p><a href="https://www.fotmob.com/nb/matches/real-madrid-vs-liverpool/2gxhcg#4947117:tab=stats" target="_blank" style="color:#004aad; font-weight:bold;">Oppdater via Fotmob</a></p>
+    <table class="statistikk-tabell">
+      <tr>
+        <th>Statistikk</th>
+        <th>PSG</th>
+        <th>Bayern München</th>
+      </tr>
+      <tr><td>Ballbesittelse</td><td>52%</td><td>48%</td></tr>
+      <tr><td>Skudd</td><td>15</td><td>14</td></tr>
+      <tr><td>Skudd på mål</td><td>7</td><td>5</td></tr>
+      <tr><td>Hjørnespark</td><td>6</td><td>4</td></tr>
+      <tr><td>Gule kort</td><td>1</td><td>2</td></tr>
+      <tr><td>Røde kort</td><td>0</td><td>0</td></tr>
+      <tr><td>Offside</td><td>2</td><td>1</td></tr>
+      <tr><td>Frispark</td><td>13</td><td>14</td></tr>
+      <tr><td>Pasningsnøyaktighet</td><td>89%</td><td>87%</td></tr>
+    </table>
+  </div>
+
+  <div class="lagoppstilling-container">
+    <button onclick="visLag('psg')">PSG</button>
+    <button onclick="visLag('bayern')">Bayern München</button>
+
+    <!-- PSG -->
+    <div id="psg" class="bane">
+      <div class="keeper spiller">Donnarumma</div>
+      <div class="forsvar">
+        <div class="spiller">Hakimi</div>
+        <div class="spiller">Skriniar</div>
+        <div class="spiller">Marquinhos</div>
+        <div class="spiller">Mendes</div>
+      </div>
+      <div class="midtbane">
+        <div class="spiller">Vitinha</div>
+        <div class="spiller">Ugarte</div>
+        <div class="spiller">Ruiz</div>
+      </div>
+      <div class="spiss">
+        <div class="spiller">Dembele</div>
+        <div class="spiller">Gonçalo Ramos</div>
+        <div class="spiller">Mbappé</div>
+      </div>
+
+      <h3>Benk</h3>
+      <div class="benk">
+        <div class="spiller">Navas</div>
+        <div class="spiller">Danilo Pereira</div>
+        <div class="spiller">Zaire-Emery</div>
+        <div class="spiller">Kolo Muani</div>
+        <div class="spiller">Soler</div>
+        <div class="spiller">Mukiele</div>
+        <div class="spiller">Barcola</div>
+        <div class="spiller">Kimpembe</div>
+        <div class="spiller">Asensio</div>
+      </div>
+      <h4>Trener: Luis Enrique</h4>
+    </div>
+
+    <!-- Bayern -->
+    <div id="bayern" class="bane">
+      <div class="keeper spiller">Neuer</div>
+      <div class="forsvar">
+        <div class="spiller">Mazraoui</div>
+        <div class="spiller">Upamecano</div>
+        <div class="spiller">de Ligt</div>
+        <div class="spiller">Davies</div>
+      </div>
+      <div class="midtbane">
+        <div class="spiller">Kimmich</div>
+        <div class="spiller">Goretzka</div>
+      </div>
+      <div class="offensiv-midtbane">
+        <div class="spiller">Coman</div>
+        <div class="spiller">Musiala</div>
+        <div class="spiller">Sané</div>
+      </div>
+      <div class="spiss">
+        <div class="spiller">Kane</div>
+      </div>
+
+      <h3>Benk</h3>
+      <div class="benk">
+        <div class="spiller">Ulreich</div>
+        <div class="spiller">Laimer</div>
+        <div class="spiller">Tel</div>
+        <div class="spiller">Müller</div>
+        <div class="spiller">Choupo-Moting</div>
+        <div class="spiller">Kim Min-jae</div>
+        <div class="spiller">Pavlovic</div>
+        <div class="spiller">Mazraoui</div>
+        <div class="spiller">Bouna Sarr</div>
+        <div class="spiller">Rafael Guerreiro</div>
+        <div class="spiller">Boey</div>
+      </div>
+      <h4>Trener: Thomas Tuchel</h4>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <p>© 2025 Sindres Fotballkrok. Laget med lidenskap for fotball ⚽</p>
+</footer>
+
+<script>
+  function visLag(lagId) {
+    document.querySelectorAll('.bane').forEach(div => div.style.display = 'none');
+    const valgtLag = document.getElementById(lagId);
+    valgtLag.style.display = 'block';
+
+    const spillere = valgtLag.querySelectorAll('.spiller');
+    spillere.forEach((spiller, i) => {
+      spiller.style.opacity = 0;
+      spiller.style.transform = 'translateY(20px)';
+      setTimeout(() => {
+        spiller.style.opacity = 1;
+        spiller.style.transform = 'translateY(0)';
+      }, i * 150);
+    });
+  }
+
+  document.querySelectorAll('.bane').forEach(div => div.style.display = 'none');
+</script>
+</body>
+</html>
+

@@ -1,0 +1,203 @@
+.auth-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 80vh;
+  gap: 50px;
+  flex-wrap: wrap;
+}
+
+.auth-box {
+  background: #1a1a1a;
+  border-radius: 15px;
+  padding: 30px;
+  width: 300px;
+  text-align: center;
+  box-shadow: 0 0 20px rgba(255,0,0,0.5), 0 0 40px rgba(0,255,0,0.3);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.auth-box:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 25px rgba(255,0,0,0.7), 0 0 50px rgba(0,255,0,0.5);
+}
+
+.auth-box h1 {
+  color: red;
+  margin-bottom: 20px;
+}
+
+.auth-box input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  border: none;
+}
+
+.glød-knapp {
+  width: 100%;
+  padding: 10px;
+  background: linear-gradient(45deg, red, green);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  box-shadow: 0 0 10px red, 0 0 10px green;
+  transition: all 0.3s ease;
+}
+
+.glød-knapp:hover {
+  box-shadow: 0 0 20px red, 0 0 20px green;
+  transform: scale(1.05);
+}
+
+/* popup */
+.popup-glød {
+  display: none;
+  position: fixed;
+  top:0; left:0; right:0; bottom:0;
+  background: rgba(0,0,0,0.6);
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.popup-glød p {
+  background: #1a1a1a;
+  color: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 0 20px red, 0 0 20px green;
+  font-size: 16px;
+  text-align: center;
+}
+
+.close-popup {
+  position: absolute;
+  top: 15px;
+  right: 20px;
+  font-size: 28px;
+  color: #fff;
+  cursor: pointer;
+}
+.auth-buttons {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  position: absolute;
+  top: 15px;
+  right: 20px;
+}
+
+.glød-knapp-sm {
+  padding: 6px 12px;
+  font-size: 14px;
+  background: linear-gradient(45deg, red, green);
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  box-shadow: 0 0 8px red, 0 0 8px green;
+  transition: all 0.3s ease;
+}
+
+.glød-knapp-sm:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 15px red, 0 0 15px green;
+}
+
+/* Navbar styling */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 20px;
+  background-color: #111;
+  position: relative;
+}
+
+.navbar .logo img {
+  height: 50px;
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 15px;
+}
+
+.nav-links li a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 5px 10px;
+  transition: all 0.3s ease;
+}
+
+.nav-links li a:hover,
+.nav-links li a.active {
+  color: red;
+  text-shadow: 0 0 8px red, 0 0 8px green;
+}
+
+/* Auth buttons */
+.auth-buttons {
+  display: flex;
+  gap: 10px;
+}
+
+.glød-knapp-sm {
+  padding: 6px 12px;
+  font-size: 14px;
+  background: linear-gradient(45deg, red, green);
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  box-shadow: 0 0 8px red, 0 0 8px green;
+  transition: all 0.3s ease;
+}
+
+.glød-knapp-sm:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 15px red, 0 0 15px green;
+}
+
+/* Hamburger mobil */
+.hamburger {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+  gap: 5px;
+}
+
+.hamburger span {
+  width: 25px;
+  height: 3px;
+  background: #fff;
+  border-radius: 3px;
+}
+
+/* Responsiv */
+@media screen and (max-width: 768px) {
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 70px;
+    right: 0;
+    flex-direction: column;
+    background-color: #111;
+    width: 200px;
+    padding: 20px;
+    border-radius: 6px;
+  }
+  
+  .nav-links.show {
+    display: flex;
+  }
+
+  .hamburger {
+    display: flex;
+  }
+}

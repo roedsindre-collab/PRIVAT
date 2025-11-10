@@ -1,0 +1,127 @@
+/* Grunnleggende */
+body {
+  background-color: #0a0a0a; /* Mørk bakgrunn som resten av siden */
+  font-family: Arial, sans-serif;
+  color: #fff;
+  margin: 0;
+  padding: 0;
+}
+
+/* Navigasjon */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #111;
+  padding: 10px 20px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 15px;
+}
+
+.nav-links li a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.nav-links li a:hover,
+.nav-links li a.active {
+  color: #ff4444;
+  text-shadow: 0 0 8px #ff4444;
+}
+
+.logo img {
+  height: 50px;
+}
+
+/* Overskrift */
+main h1 {
+  text-align: center;
+  font-size: 3em;
+  color: #ff4444;
+  text-shadow: 0 0 15px #ff4444;
+  margin: 40px 0;
+}
+
+/* Liga-seksjon */
+.liga {
+  margin: 50px auto;
+  max-width: 1200px;
+}
+
+.liga h2 {
+  text-align: center;
+  font-size: 2em;
+  color: #ffd700;
+  text-shadow: 0 0 8px #ffd700;
+  margin-bottom: 30px;
+}
+
+/* Kortene */
+.cards {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.card {
+  background: linear-gradient(145deg, #111, #222);
+  border-radius: 15px;
+  padding: 15px;
+  width: 200px;
+  text-align: center;
+  box-shadow: 0 0 15px rgba(255, 255, 255, 0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+  cursor: pointer;
+}
+
+.card img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+.card h3 {
+  margin: 10px 0 5px 0;
+  color: #ff4444;
+  text-shadow: 0 0 5px #ff4444;
+}
+
+.card p {
+  margin: 5px 0;
+  font-size: 0.9em;
+  color: #fff;
+}
+
+/* Hover-effekt */
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 0 25px #00ff00, 0 0 35px #ff4444;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 15px;
+  background-color: #111;
+  color: #fff;
+  font-size: 0.9em;
+}
+
+/* Responsivt */
+@media (max-width: 768px) {
+  .cards {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .card {
+    width: 80%;
+  }
+}
+

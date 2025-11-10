@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Abonnement – Sindres Fotballkrok</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+<header>
+  <nav class="navbar">
+    <div class="logo">
+      <a href="index.html"><img src="bilder/logo.png" alt="Sindres Fotballkrok"></a>
+    </div>
+
+    <ul class="nav-links">
+      <li><a href="index.html" class="active">Hjem</a></li>
+      <li><a href="nyheter.html">Nyheter</a></li>
+      <li><a href="kamper.html">Kamper</a></li>
+      <li><a href="statistikk.html">Statistikk</a></li>
+      <li><a href="ommeg.html">Om meg</a></li>
+      <li><a href="kontakt.html">Kontakt</a></li>
+      <li><a href="abonnement.html">Abonnement</a></li>
+    </ul>
+
+    <div class="auth-buttons">
+      <a href="loginn.html" class="glød-knapp-sm hvit-bakgrunn">Logg inn</a>
+      <a href="registrer.html" class="glød-knapp-sm hvit-bakgrunn">Registrer</a>
+    </div>
+
+    <!-- Hamburger for mobil -->
+    <div class="hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </nav>
+</header>
+
+
+  <!-- ABONNEMENT-SEKSJON -->
+  <section class="abonnement-seksjon">
+    <h1 class="abonnement-tittel">Velg ditt abonnement 💳</h1>
+    <p class="abonnement-intro">Finn den pakken som passer deg best. Alle abonnement gir deg full tilgang til fotballnyheter, kampoversikt og eksklusive rapporter.</p>
+
+    <div class="abonnement-container">
+
+      <!-- GRATIS -->
+      <div class="abonnement-kort gratis">
+        <h2>Gratis</h2>
+        <p class="pris">0 kr / mnd</p>
+        <ul>
+          <li>✔ Tilgang til nyheter</li>
+          <li>✔ Kampoversikt</li>
+          <li>✖ Ingen statistikk</li>
+          <li>✖ Ingen medlemsfordeler</li>
+        </ul>
+        <a href="betaling.html?plan=gratis" class="abonnement-knapp">Velg Gratis</a>
+      </div>
+
+      <!-- PLUS -->
+      <div class="abonnement-kort plus">
+        <h2>Plus</h2>
+        <p class="pris">179 kr / mnd</p>
+        <ul>
+          <li>✔ Alt i gratis</li>
+          <li>✔ Kampanalyser</li>
+          <li>✔ Kommentarer på artikler</li>
+        </ul>
+        <a href="betaling.html?plan=plus" class="abonnement-knapp">Velg Plus</a>
+      </div>
+
+      <!-- PREMIUM -->
+      <div class="abonnement-kort premium">
+        <h2>Premium</h2>
+        <p class="pris">259 kr / mnd</p>
+        <ul>
+          <li>✔ Alt i Plus</li>
+          <li>✔ Avansert statistikk</li>
+          <li>✔ Eksklusive intervjuer</li>
+        </ul>
+        <a href="betaling.html?plan=premium" class="abonnement-knapp">Velg Premium</a>
+      </div>
+
+      <!-- PREMIUM+ -->
+      <div class="abonnement-kort premiumplus">
+        <h2>Premium+</h2>
+        <p class="pris">399 kr / mnd</p>
+        <ul>
+          <li>✔ Alt i Premium</li>
+          <li>✔ Eget profilområde</li>
+          <li>✔ Prioritert support</li>
+        </ul>
+        <a href="betaling.html?plan=premiumplus" class="abonnement-knapp">Velg Premium+</a>
+      </div>
+
+    </div>
+
+    <div class="andre-alternativer">
+      <button id="vip-btn" class="vip-knapp">Andre alternativer</button>
+      <div id="vip-alternativ" class="vip-boks" style="display:none;">
+        <h2>VIP</h2>
+        <p class="pris">599 kr / mnd</p>
+        <ul>
+          <li>✔ Alt i Premium+</li>
+          <li>✔ Ferdig opprettet profil</li>
+          <li>✔ Personlig kundeservice</li>
+        </ul>
+        <a href="betaling.html?plan=vip" class="abonnement-knapp">Velg VIP</a>
+      </div>
+    </div>
+
+  </section>
+
+  <footer>
+    <p>© 2025 Sindres Fotballkrok. Alle rettigheter forbeholdt.</p>
+  </footer>
+
+  <script>
+    // Viser VIP-alternativ når du trykker "Andre alternativer"
+    document.getElementById("vip-btn").addEventListener("click", function() {
+      const vipBoks = document.getElementById("vip-alternativ");
+      vipBoks.style.display = vipBoks.style.display === "none" ? "block" : "none";
+    });
+  </script>
+
+</body>
+</html>
+

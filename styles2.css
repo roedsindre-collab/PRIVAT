@@ -1,0 +1,119 @@
+/* ----- MENY ----- */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #111; /* mørk bakgrunn som style.css */
+  padding: 10px 20px;
+  border-bottom: 2px solid #ff0000; /* litt glød/liverpool touch */
+}
+
+.navbar .logo img {
+  height: 50px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links li a {
+  text-decoration: none;
+  color: #fff;
+  font-weight: bold;
+  padding: 5px 10px;
+  border-radius: 5px;
+  transition: 0.3s;
+}
+
+.nav-links li a:hover,
+.nav-links li a.active {
+  background-color: #ff0000;
+  box-shadow: 0 0 10px #ff4444;
+}
+
+/* ----- BANEN / LAGOPPSTILLING ----- */
+.bane {
+  display: grid;
+  grid-template-rows: repeat(5, 120px);
+  grid-template-columns: repeat(7, 120px);
+  gap: 10px;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(to bottom, #004400, #007700);
+  padding: 20px;
+  border-radius: 20px;
+  width: 850px;
+  margin: 50px auto;
+  box-shadow: 0 0 20px #000;
+}
+
+.spiller {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  background-color: #c8102e;
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+  text-align: center;
+  box-shadow: 0 0 5px #fff;
+  opacity: 0;
+  font-size: 0.9rem;
+  padding: 5px;
+  transition: transform 0.3s;
+}
+
+.spiller:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 25px #ff4444;
+}
+
+/* POSISJONERING (4-2-3-1) */
+#keeper { grid-row: 5; grid-column: 4; }
+#forsvar1 { grid-row: 4; grid-column: 2; }
+#forsvar2 { grid-row: 4; grid-column: 3; }
+#forsvar3 { grid-row: 4; grid-column: 5; }
+#forsvar4 { grid-row: 4; grid-column: 6; }
+#dm1 { grid-row: 3; grid-column: 3; }
+#dm2 { grid-row: 3; grid-column: 5; }
+#om1 { grid-row: 2; grid-column: 2; }
+#om2 { grid-row: 2; grid-column: 4; }
+#om3 { grid-row: 2; grid-column: 6; }
+#spiss { grid-row: 1; grid-column: 4; }
+
+/* Glow animasjon */
+.glow {
+  animation: glowFade 2s ease-in-out forwards;
+}
+
+@keyframes glowFade {
+  0% { opacity: 0; box-shadow: 0 0 5px #fff; }
+  50% { opacity: 1; box-shadow: 0 0 25px #ff4444; }
+  100% { opacity: 1; box-shadow: 0 0 15px #ff0000; }
+}
+
+/* RESPONSIV */
+@media (max-width: 768px) {
+  .bane {
+    grid-template-columns: repeat(3, 100px);
+    grid-template-rows: repeat(11, 100px);
+    width: 100%;
+    padding: 10px;
+  }
+  .spiller {
+    width: 100px;
+    height: 100px;
+    font-size: 0.8rem;
+  }
+  .nav-links {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
+
+
+

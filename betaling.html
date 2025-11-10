@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Betaling | Sindres Fotballkrok</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="betaling.css">
+</head>
+<body>
+
+  <header>
+    <nav class="navbar">
+      <div class="logo">
+        <a href="index.html"><img src="bilder/logo.png" alt="Sindres Fotballkrok"></a>
+      </div>
+
+      <ul class="nav-links">
+        <li><a href="index.html">Hjem</a></li>
+        <li><a href="nyheter.html">Nyheter</a></li>
+        <li><a href="kamper.html">Kamper</a></li>
+        <li><a href="statistikk.html">Statistikk</a></li>
+        <li><a href="spillere.html">Spillere</a></li>
+        <li><a href="ommeg.html">Om meg</a></li>
+        <li><a href="kontakt.html">Kontakt</a></li>
+        <li><a href="abonnement.html" class="active">Abonnement</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="betaling-container">
+    <h1>💳 Betaling</h1>
+    <p class="advarsel">
+      ⚠️ Dette er ikke en ekte betalingsside — kun en test!
+    </p>
+
+    <div class="progress-bar">
+      <div class="step active">1</div>
+      <div class="line"></div>
+      <div class="step">2</div>
+      <div class="line"></div>
+      <div class="step">3</div>
+    </div>
+
+    <div class="betaling-boks">
+      <div id="trinn1" class="trinn aktivt-trinn">
+        <h2>Trinn 1: Personlig informasjon</h2>
+        <form id="personlig-info">
+          <input type="text" placeholder="Fullt navn" required>
+          <input type="email" placeholder="E-post" required>
+          <input type="text" placeholder="Adresse" required>
+          <button type="button" onclick="nesteTrinn(2)">Neste</button>
+        </form>
+      </div>
+
+      <div id="trinn2" class="trinn">
+        <h2>Trinn 2: Kortinformasjon</h2>
+        <form id="kort-info">
+          <input type="text" placeholder="Kortnummer" required>
+          <input type="text" placeholder="Utløpsdato (MM/ÅÅ)" required>
+          <input type="text" placeholder="CVV" required>
+          <div class="knapper">
+            <button type="button" onclick="forrigeTrinn(1)">Tilbake</button>
+            <button type="button" onclick="nesteTrinn(3)">Neste</button>
+          </div>
+        </form>
+      </div>
+
+      <div id="trinn3" class="trinn">
+        <h2>Trinn 3: Bekreft betaling</h2>
+        <p>Kontroller at all informasjon er korrekt før du bekrefter.</p>
+        <div class="knapper">
+          <button type="button" onclick="forrigeTrinn(2)">Tilbake</button>
+          <button type="submit" onclick="fullført()">Bekreft betaling</button>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script>
+    function nesteTrinn(nr) {
+      document.querySelectorAll('.trinn').forEach(div => div.classList.remove('aktivt-trinn'));
+      document.getElementById('trinn' + nr).classList.add('aktivt-trinn');
+      document.querySelectorAll('.step').forEach((s, i) => {
+        s.classList.toggle('active', i < nr);
+      });
+    }
+
+    function forrigeTrinn(nr) {
+      nesteTrinn(nr);
+    }
+
+    function fullført() {
+      alert("✅ Betalingen er simulert! Takk for at du tester Sindres Fotballkrok 💚");
+      window.location.href = "index.html";
+    }
+  </script>
+
+</body>
+</html>
+

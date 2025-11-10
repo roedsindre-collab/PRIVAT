@@ -1,0 +1,119 @@
+body {
+  background: radial-gradient(circle at top, #0d0d0d, #050505);
+  color: white;
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+}
+
+.betaling-container {
+  text-align: center;
+  margin-top: 80px;
+}
+
+.betaling-container h1 {
+  font-size: 2.5em;
+  color: #00ff99;
+  text-shadow: 0 0 15px #00ff99;
+}
+
+.advarsel {
+  color: #ff4d4d;
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+.progress-bar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 30px 0;
+}
+
+.step {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 3px solid #00ff99;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  color: white;
+  transition: 0.3s;
+}
+
+.step.active {
+  background: #00ff99;
+  color: #000;
+  box-shadow: 0 0 15px #00ff99;
+}
+
+.line {
+  width: 60px;
+  height: 3px;
+  background: #00ff99;
+}
+
+.betaling-boks {
+  background: rgba(0, 0, 0, 0.6);
+  border: 2px solid #00ff99;
+  box-shadow: 0 0 25px #00ff99;
+  border-radius: 15px;
+  padding: 30px;
+  width: 90%;
+  max-width: 500px;
+  margin: 0 auto;
+  animation: fadeIn 0.8s ease-in-out;
+}
+
+.trinn {
+  display: none;
+}
+
+.aktivt-trinn {
+  display: block;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 15px;
+}
+
+input {
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+}
+
+button {
+  background: #00ff99;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  color: black;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+button:hover {
+  box-shadow: 0 0 15px #00ff99;
+  transform: scale(1.05);
+}
+
+.knapper {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+

@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Liverpool VS Real Madrid - Sindres Fotballkrok</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* Lagoppstilling */
+    .lagoppstilling-container {
+      margin-top: 30px;
+    }
+
+    .bane {
+      margin-top: 20px;
+      padding: 20px;
+      background: linear-gradient(to bottom, #0b3d91, #062f6c);
+      border-radius: 15px;
+      color: #fff;
+      display: none;
+      text-align: center;
+    }
+
+    .spiller {
+      display: inline-block;
+      margin: 5px;
+      padding: 10px 15px;
+      background-color: rgba(0, 128, 0, 0.8);
+      border-radius: 8px;
+      font-weight: bold;
+      min-width: 80px;
+      transition: all 0.5s ease;
+      cursor: default;
+    }
+
+    .forsvar, .midtbane, .offensiv-midtbane, .defensiv-midtbane, .midtbane-sentral, .spiss {
+      margin: 10px 0;
+    }
+
+    .benk {
+      margin-top: 15px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .benk .spiller {
+      background-color: rgba(128, 0, 0, 0.8);
+    }
+
+    h3, h4 {
+      margin-top: 15px;
+    }
+
+    /* Statistikk-tabell */
+    .statistikk-tabell {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 20px;
+    }
+
+    .statistikk-tabell th, .statistikk-tabell td {
+      border: 1px solid #ccc;
+      padding: 8px;
+      text-align: center;
+    }
+
+    .statistikk-tabell th {
+      background-color: #0b3d91;
+      color: #fff;
+    }
+
+    .statistikk-tabell tr:nth-child(even) {
+      background-color: rgba(0,0,0,0.05);
+    }
+
+    .lagoppstilling-container button {
+      margin: 10px;
+      padding: 8px 16px;
+      font-size: 16px;
+      cursor: pointer;
+      border-radius: 8px;
+      border: none;
+      background-color: #0b3d91;
+      color: #fff;
+      transition: all 0.3s ease;
+    }
+
+    .lagoppstilling-container button:hover {
+      background-color: #062f6c;
+    }
+  </style>
+</head>
+<body>
+<header>
+  <nav class="navbar">
+    <div class="logo">
+      <a href="index.html"><img src="bilder/logo.png" alt="Sindres Fotballkrok"></a>
+    </div>
+
+    <ul class="nav-links">
+      <li><a href="index.html">Hjem</a></li>
+      <li><a href="nyheter.html">Nyheter</a></li>
+      <li><a href="kamper.html" class="active">Kamper</a></li>
+      <li><a href="statistikk.html">Statistikk</a></li>
+      <li><a href="spillere.html">Spillere</a></li>
+      <li><a href="ommeg.html">Om meg</a></li>
+      <li><a href="kontakt.html">Kontakt</a></li>
+      <li><a href="abonnement.html">Abonnement</a></li>
+    </ul>
+
+    <div class="auth-buttons">
+      <a href="logginn.html" class="glød-knapp-sm login">Logg inn</a>
+      <a href="registrer.html" class="glød-knapp-sm register">Registrer</a>
+    </div>
+
+    <div class="hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </nav>
+</header>
+
+<main>
+  <h1>Liverpool VS Real Madrid</h1>
+
+  <div class="mini-bane">
+    <div class="ball"></div>
+    <p class="bane-text">Anfield Stadium</p>
+  </div>
+
+  <div class="kamp-info">
+    <p>Stadion: Anfield</p>
+    <p>Dato: Onsdag 6. November 2025</p>
+    <p>Klokkeslett: 21:00</p>
+  </div>
+
+  <!-- Statistikk -->
+  <div class="kamp-statistikk">
+    <h2>Statistikk</h2>
+    <table class="statistikk-tabell">
+      <tr>
+        <th>Statistikk</th>
+        <th>Liverpool</th>
+        <th>Real Madrid</th>
+      </tr>
+      <tr><td>Ballbesittelse</td><td>39%</td><td>61%</td></tr>
+      <tr><td>Skudd</td><td>17</td><td>8</td></tr>
+      <tr><td>Skudd på mål</td><td>9</td><td>3</td></tr>
+      <tr><td>Hjørnespark</td><td>5</td><td>6</td></tr>
+      <tr><td>Gule kort</td><td>1</td><td>4</td></tr>
+      <tr><td>Røde kort</td><td>0</td><td>0</td></tr>
+      <tr><td>Offside</td><td>2</td><td>0</td></tr>
+      <tr><td>Frispark</td><td>16</td><td>11</td></tr>
+      <tr><td>Pasningsnøyaktighet</td><td>77%</td><td>87%</td></tr>
+    </table>
+  </div>
+
+  <!-- Lagoppstilling -->
+  <div class="lagoppstilling-container">
+    <button onclick="visLag('liverpool')">Liverpool</button>
+    <button onclick="visLag('real-madrid')">Real Madrid</button>
+
+    <!-- Liverpool 4-2-3-1 -->
+    <div id="liverpool" class="bane">
+      <div class="keeper spiller">Mamadashvilli</div>
+      <div class="forsvar">
+        <div class="spiller">Bradley</div>
+        <div class="spiller">Virgil</div>
+        <div class="spiller">Konaté</div>
+        <div class="spiller">Robertson</div>
+      </div>
+      <div class="midtbane">
+        <div class="spiller">Gravenberch</div>
+        <div class="spiller">Mac Allister</div>
+      </div>
+      <div class="offensiv-midtbane">
+        <div class="spiller">Wirtz</div>
+        <div class="spiller">Szoboslai</div>
+        <div class="spiller">Salah</div>
+      </div>
+      <div class="spiss">
+        <div class="spiller">Ekitike</div>
+      </div>
+
+      <h3>Benk</h3>
+      
+        <div class="spiller">Misciur</div>
+        <div class="spiller">Woodman</div>
+      <div class="spiller">Endo</div>
+      </div>
+      <h4>Trener: Arne Slot</h4>
+    </div>
+
+    <!-- Real Madrid 4-1-4-1 -->
+    <div id="real-madrid" class="bane">
+      <div class="keeper spiller">Courtois</div>
+      <div class="forsvar">
+        <div class="spiller">Carreras</div>
+        <div class="spiller">Hujisen</div>
+        <div class="spiller">Militao</div>
+        <div class="spiller">Valverde</div>
+      </div>
+      <div class="defensiv-midtbane">
+        <div class="spiller">Tchouameni</div>
+      </div>
+      <div class="midtbane-sentral">
+        <div class="spiller">Camavinga</div>
+        <div class="spiller">Guler</div>
+        <div class="spiller">Bellingham</div>
+        <div class="spiller">Vinicius</div>
+      </div>
+      <div class="spiss">
+        <div class="spiller">Mbappe</div>
+      </div>
+
+      <h3>Benk</h3>
+      <div class="benk">
+        <div class="spiller">Rodrygo</div>
+        <div class="spiller">Asensio</div>
+        <div class="spiller">Modric</div>
+      </div>
+      <h4>Trener: Carlo Ancelotti</h4>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <p>© 2025 Sindres Fotballkrok. Laget med lidenskap for fotball ⚽</p>
+</footer>
+
+<script>
+  function visLag(lagId) {
+    const lagDivs = document.querySelectorAll('.bane');
+    lagDivs.forEach(div => div.style.display = 'none');
+
+    const valgtLag = document.getElementById(lagId);
+    valgtLag.style.display = 'block';
+
+    // animasjon
+    const spillere = valgtLag.querySelectorAll('.spiller');
+    spillere.forEach((spiller, i) => {
+      spiller.style.opacity = 0;
+      spiller.style.transform = 'translateY(20px)';
+      setTimeout(() => {
+        spiller.style.opacity = 1;
+        spiller.style.transform = 'translateY(0)';
+      }, i * 150);
+    });
+  }
+
+  // Skjul lag ved start
+  document.querySelectorAll('.bane').forEach(div => div.style.display = 'none');
+</script>
+</body>
+</html>
+
